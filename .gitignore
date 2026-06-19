@@ -1,0 +1,5 @@
+##exclude data files
+*.sav
+.Rproj.user
+raw_data/
+processed_data/
